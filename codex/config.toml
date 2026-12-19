@@ -1,0 +1,9 @@
+# ~/.codex/config.toml  (Windows: %USERPROFILE%\.codex\config.toml)
+# Codex ignores model_provider in a project-level .codex/config.toml, so use the one in your home folder.
+model = "sol-6.2"
+model_provider = "aifromu"
+
+[model_providers.aifromu]
+name = "AI From U"
+base_url = "https://api.aifromu.com/v1"
+env_key = "AI_FROM_U_API_KEY"
