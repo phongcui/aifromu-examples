@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "aifromu": {
+      "name": "AI From U",
+      "env": ["AI_FROM_U_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://api.aifromu.com/v1"
+      },
+      "discovery": { "format": "openai" }
+    }
+  }
+}
