@@ -11,7 +11,7 @@ Create a **Custom Model Endpoint** credential:
 | Name | `AI From U` |
 | Base URL | `https://api.aifromu.com/v1` |
 | Authentication | Bearer Token |
-| Token | your AI From U key |
+| API Key | your AI From U key |
 
 The base URL must end in `/v1`; n8n appends `/chat/completions`, `/responses` and `/models` itself.
 
