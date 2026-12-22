@@ -19,6 +19,10 @@ Models:    GET https://api.aifromu.com/v1/models
 | [`node/`](node) | Official `openai` Node.js SDK |
 | [`curl/`](curl) | Raw HTTP requests |
 
+## Another tool or another provider?
+
+The [config generator](https://aifromu.com/tools/config-generator) writes the setup for Codex CLI, OpenCode, Cline, Continue, Zed or n8n from a base URL and a model ID. It works with any OpenAI-compatible provider, explains the common errors (401, 404, model not found), and never asks for your key.
+
 ## Models
 
 | Model | Underlying model | Good for |
